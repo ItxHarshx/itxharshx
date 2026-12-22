@@ -22,7 +22,16 @@
 <picture><source media="(max-width: 720px)" srcset="./profile/compact/connect.svg"><img src="./profile/connect.svg" width="100%" draggable="false" alt="Connect With Me"></picture>
 
 <p align="center">
-  <a href="https://github.com/itxharshx"><picture><source media="(max-width: 720px)" srcset="./profile/compact/github.svg"><img src="./profile/github.svg" width="48%" draggable="false" alt="GitHub"></picture></a> <a href="https://t.me/brandedpsycho"><picture><source media="(max-width: 720px)" srcset="./profile/compact/telegram.svg"><img src="./profile/telegram.svg" width="48%" draggable="false" alt="Telegram"></picture></a>
+  <picture>
+    <source media="(max-width: 720px)" srcset="./profile/compact/portfolio.svg">
+    <img src="./profile/portfolio.svg" width="48%" draggable="false" alt="Portfolio — Coming soon">
+  </picture>
+  <a href="https://t.me/brandedpsycho">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./profile/compact/telegram.svg">
+      <img src="./profile/telegram.svg" width="48%" draggable="false" alt="Telegram">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
