@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 165 48" width="165" height="48">
+  <style>
+    svg{user-select:none}
+    .bg{fill:#f8f9fb;stroke:#d3d7da}
+    .text{fill:#22262c}
+    .icon{stroke:#22262c}
+    .status{fill:#af541d}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#151a20;stroke:#373e46}
+      .text{fill:#f0f2f4}
+      .icon{stroke:#f0f2f4}
+      .status{fill:#ffb16a}
+    }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="163" height="46" rx="11"></rect>
+
+  <g class="icon" fill="none" stroke-width="1.8" stroke-linecap="round" transform="translate(11 13) scale(.78)">
+    <circle cx="14" cy="14" r="12"></circle>
+    <ellipse cx="14" cy="14" rx="5.5" ry="12"></ellipse>
+    <path d="M2 14H26M5 6.5Q14 11 23 6.5M5 21.5Q14 17 23 21.5"></path>
+  </g>
+
+  <text class="text" x="40" y="29" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Portfolio</text>
+
+  <circle class="status" cx="119" cy="24" r="2.3"></circle>
+
+  <text class="status" x="126" y="27.5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500">Soon</text>
+</svg>
