@@ -29,8 +29,33 @@
   <a href="https://www.linkedin.com/in/brandedpsycho/"><picture><source media="(max-width: 720px)" srcset="./profile/compact/linkedin.svg"><img src="./profile/linkedin.svg" width="48%" draggable="false" alt="LinkedIn"></picture></a> <a href="mailto:itxharshx@gmail.com"><picture><source media="(max-width: 720px)" srcset="./profile/compact/email.svg"><img src="./profile/email.svg" width="48%" draggable="false" alt="Email"></picture></a>
 </p>
 
-<picture><source media="(max-width: 720px)" srcset="./profile/compact/about.svg"><img src="./profile/about.svg" width="100%" draggable="false" alt="About Me. I'm Harsh, a computer science student at ABESIT. Some of my favorite projects start with a question from a classmate. “Where’s the timetable?” was a good reason to put schedules, tasks and notes in one place.  I like working on both sides of a feature. I’ll spend an evening figuring out how to store the data, then another getting a small interaction to feel right. Lately, I’ve been learning how to design databases and drawing little animations in SVG.  Most of my repositories are private. If you’re working on a tool for students, I’d love to hear what you’re building."></picture>
+<p align="left">
+  <strong>About Me</strong>
+</p>
 
+<p>
+  I’m <strong>Harsh</strong>, a developer, designer, and computer science student with a curiosity for how technology works and how people interact with it. I enjoy turning simple ideas into things that people can actually use, while paying close attention to the details that shape their experience.
+</p>
+
+<p>
+  Most of my work lives inside <strong>Telegram</strong>, where I build bots, experiment with AI, and explore conversational experiences. I'm particularly interested in the human side of technology — what makes a conversation feel natural, how software can develop a personality, and how small interactions can make a difference.
+</p>
+
+<p>
+  Beyond Telegram, I spend my time building web applications, designing interfaces, and experimenting with interactive illustrations and animations. I have a strong preference for minimal design, carefully chosen typography, subtle motion, and interfaces that feel intuitive.
+</p>
+
+<p>
+  I enjoy working across the entire development process, from designing the interface and writing backend logic to managing databases and deploying the final product. I like understanding how every piece fits together and why it works the way it does.
+</p>
+
+<p>
+  Most of my repositories are private, containing personal projects, experiments, and ideas that are still taking shape. I'm constantly learning, exploring new technologies, breaking things, fixing them, and occasionally rethinking everything from scratch.
+</p>
+
+<p align="center">
+  <em>I'd rather ship one thing that feels alive than ten that just work.</em>
+</p>
 <p align="center">
   <img width="100%" src="./profile/snake.svg" draggable="false" alt="Decorative animated snake">
 </p>
